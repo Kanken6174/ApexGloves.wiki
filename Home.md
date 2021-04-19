@@ -1,6 +1,6 @@
-Welcome to the ApexGloves wiki!
+# Welcome to the ApexGloves wiki!
 
-Current roadmap:
+## Current roadmap:
 
 Breadboard-based prototypes :white_check_mark:
 
